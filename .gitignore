@@ -1,0 +1,67 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Uploaded files and generated albums
+uploads/
+generated/
+temp/
+
+# Database
+*.db
+*.sqlite
+
+# Testing
+coverage/
+.nyc_output/
+.pytest_cache/
+test-photos/
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.raw
+!test-data/**/*.jpg
+!test-data/**/*.jpeg
+!test-data/**/*.png
+
+# ML models cache
+.cache/
+models/
+*.pth
+*.pt
+*.h5
+
